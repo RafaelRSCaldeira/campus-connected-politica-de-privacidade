@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade — Campus Connected</title>
+<meta name="description" content="Como o app Campus Connected coleta, usa, guarda e compartilha dados.">
+<style>
+  :root {
+    --vermelho: #AB181C;
+    --texto: #1d1d1f;
+    --suave: #5b5b60;
+    --linha: #e4e4e7;
+    --fundo: #ffffff;
+    --caixa: #f6f6f7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --texto: #f2f2f3; --suave: #a8a8ae; --linha: #34343a; --fundo: #141416; --caixa: #1e1e22; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--fundo);
+    color: var(--texto);
+    font: 17px/1.6 "Roboto", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }
+  header { background: var(--vermelho); color: #fff; padding: 40px 20px 32px; }
+  header .in, main { max-width: 760px; margin: 0 auto; }
+  header p { margin: 4px 0 0; opacity: .9; }
+  h1 { font-size: 32px; line-height: 1.2; margin: 0; }
+  main { padding: 8px 20px 64px; }
+  h2 { font-size: 22px; line-height: 1.3; margin: 40px 0 8px; padding-top: 8px; border-top: 1px solid var(--linha); }
+  h3 { font-size: 18px; margin: 24px 0 4px; }
+  p, li { max-width: 68ch; }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  a { color: var(--vermelho); }
+  @media (prefers-color-scheme: dark) { a { color: #ff7a7e; } }
+  .resumo { background: var(--caixa); border-left: 4px solid var(--vermelho); padding: 12px 20px; margin: 24px 0; border-radius: 4px; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; margin: 12px 0; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--linha); }
+  th { font-weight: 700; }
+  .tabela { overflow-x: auto; }
+  footer { color: var(--suave); font-size: 14px; margin-top: 48px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="in">
+    <h1>Política de Privacidade do Campus Connected</h1>
+    <p>Última atualização: 9 de dezembro de 2026</p>
+  </div>
+</header>
+<main>
+
+<p>Esta política explica quais dados o aplicativo <strong>Campus Connected</strong> (Android, pacote <code>com.rafaelrscaldeira.campusconnected</code>, e versão web) coleta, para que os usa, onde os guarda, por quanto tempo e com quem os compartilha. Ela segue a Lei Geral de Proteção de Dados (Lei nº 13.709/2018, LGPD).</p>
+
+<div class="resumo">
+  <p><strong>Em resumo:</strong></p>
+  <ul>
+    <li>Estudantes usam o app <strong>sem criar conta</strong>. Não pedimos nome, e-mail, telefone, matrícula nem CPF.</li>
+    <li>Sua grade, suas faltas, suas notas e o histórico de presença ficam <strong>só no seu aparelho</strong>.</li>
+    <li>A localização serve para mostrar você no mapa, traçar rotas e, se você ligar, contar faltas e o movimento do campus. <strong>Fora do campus, nenhuma posição é registrada.</strong></li>
+    <li>O que vai para o servidor é anônimo ou pseudônimo (um identificador aleatório, nunca o seu nome).</li>
+    <li><strong>Não vendemos dados</strong>, não exibimos anúncios e não usamos SDKs de publicidade ou de análise de terceiros.</li>
+  </ul>
+</div>
+
+<h2>1. Quem é o responsável</h2>
+<p>O controlador dos dados é Rafael Rego dos Santos Caldeira, desenvolvedor do Campus Connected. Para qualquer assunto de privacidade, escreva para <a href="mailto:rafaelrscaldeira@gmail.com">rafaelrscaldeira@gmail.com</a>.</p>
+
+<h2>2. Dados que ficam só no seu aparelho</h2>
+<p>Estes dados são criados e guardados no armazenamento local do app. Não são enviados ao servidor nem a ninguém:</p>
+<ul>
+  <li><strong>Grade de aulas e etapa/turma</strong> que você escolhe.</li>
+  <li><strong>Faltas e presença:</strong> os horários de aula em que o app detectou você dentro do campus, as faltas que você marca no botão “Faltei” e o calendário de presença.</li>
+  <li><strong>Notas e provas</strong> que você anota.</li>
+  <li><strong>Preferências</strong> (tema, lembretes, recursos ligados ou desligados).</li>
+  <li><strong>Histórico</strong> dos seus reportes e das presenças em eventos, para você acompanhá-los.</li>
+  <li><strong>Conversa com o assistente</strong>, enquanto o app está aberto.</li>
+  <li>Os <strong>widgets</strong> da tela inicial (Próxima aula e Presença) leem esses mesmos dados locais.</li>
+</ul>
+<p>Para apagar tudo, use “Limpar dados” nas configurações do Android para o Campus Connected, ou desinstale o app.</p>
+
+<h2>3. Dados enviados ao servidor do Campus Connected</h2>
+
+<h3>3.1 Localização</h3>
+<p>O app pede acesso à localização precisa. Você pode negar e continuar usando o app; só perde os recursos abaixo.</p>
+<ul>
+  <li><strong>Com o app aberto:</strong> a posição é usada no aparelho para mostrar onde você está no mapa. Ao pedir uma rota a partir da sua posição, o app envia a posição convertida para coordenadas do mapa do campus; o servidor calcula a rota e não guarda essas coordenadas (registra só que uma rota foi pedida, de “sua posição” para o destino).</li>
+  <li><strong>Em segundo plano (permissão “Permitir o tempo todo”), só se você ligar:</strong>
+    <ul>
+      <li><em>Contagem de faltas:</em> o app verifica se você está dentro do campus nos horários das suas aulas. O resultado fica só no aparelho.</li>
+      <li><em>Movimento no mapa:</em> enquanto você está dentro do campus, o app envia a cada minuto um ponto do mapa do campus, <strong>sem nenhum identificador</strong> (nem do aparelho, nem de sessão). O servidor arredonda o ponto para um quadrado do mapa, guarda só esse quadrado e a hora, e apaga em 10 minutos. O mapa só mostra quadrados com 3 ou mais pessoas. Fora do campus nada é enviado. No Android, uma notificação fixa avisa enquanto isso acontece.</li>
+    </ul>
+  </li>
+</ul>
+
+<h3>3.2 Reportes de problemas e canal da Segurança</h3>
+<p>Quando você reporta um problema no campus, enviamos a categoria, a descrição que você escreveu, o prédio e o andar e, se você quiser, uma foto. A foto é verificada por antivírus e regravada sem metadados (EXIF, localização da câmera, modelo do aparelho). Os reportes comuns são anônimos. No canal da Segurança (por exemplo, achados e perdidos), você pode deixar um contato <strong>opcional</strong> para ser procurado; ele só é visto pela equipe que atende o reporte.</p>
+<p>Peça para não escrever dados pessoais na descrição nem fotografar rostos ou documentos.</p>
+
+<h3>3.3 Presença em eventos por QR code</h3>
+<p>A câmera é usada só para ler o QR code do evento; nenhuma imagem é guardada ou enviada. O app envia o código lido e o identificador do aparelho (ver 3.6). O servidor registra que aquele aparelho esteve no evento, para contar uma presença por aparelho.</p>
+
+<h3>3.4 Assistente (chat)</h3>
+<p>As perguntas que você faz ao assistente, com as últimas mensagens da conversa, são enviadas ao servidor para gerar a resposta. O modelo de linguagem roda no <strong>próprio servidor do Campus Connected</strong>; as perguntas <strong>não são enviadas a empresas de inteligência artificial</strong>. Antes de guardar a pergunta para melhorar as respostas, o servidor mascara e-mails, telefones, CPF e números de matrícula ou de documentos. Não escreva dados pessoais no chat.</p>
+
+<h3>3.5 Estatísticas de uso</h3>
+<p>O app envia eventos de uso anônimos: que telas foram abertas, que itens do mapa ou notícias foram tocados, buscas no mapa sem resultado (com dados pessoais mascarados), a plataforma (Android, iOS ou web) e a versão do app. Esses eventos levam um <strong>identificador de sessão aleatório que é trocado a cada 7 dias</strong>. O servidor estima a região aproximada (cidade) pelo endereço IP e descarta o IP logo em seguida. Usamos esses dados para saber o que funciona, corrigir problemas e ordenar sugestões de busca. Avaliações de conteúdo (“foi útil?”) também são registradas sem identificar você.</p>
+
+<h3>3.6 Identificador do aparelho</h3>
+<p>Na primeira vez em que você envia um reporte ou registra presença, o app cria um número aleatório e o guarda no aparelho. Ele não tem relação com seu nome, telefone, IMEI, ID de publicidade ou outros apps. O servidor guarda só uma versão cifrada (HMAC) desse número, usada para contar uma presença por aparelho em eventos e para bloquear aparelhos que enviaram conteúdo impróprio. Ao limpar os dados do app, um novo número é criado.</p>
+
+<h3>3.7 Endereço IP e dados técnicos</h3>
+<p>Como em qualquer conexão à internet, o servidor recebe o endereço IP do aparelho. Ele é usado em memória para limitar abusos (excesso de requisições) e para a estimativa de cidade descrita em 3.5; não é gravado no banco de dados nem nos registros da aplicação.</p>
+
+<h2>4. Permissões do aparelho</h2>
+<div class="tabela">
+<table>
+  <tr><th>Permissão</th><th>Para quê</th><th>Obrigatória?</th></tr>
+  <tr><td>Localização (em uso)</td><td>Mostrar você no mapa e traçar rotas</td><td>Não</td></tr>
+  <tr><td>Localização em segundo plano</td><td>Contar faltas e, se você ligar, o movimento anônimo no campus</td><td>Não</td></tr>
+  <tr><td>Câmera</td><td>Ler QR code de eventos; fotografar um problema a reportar</td><td>Não</td></tr>
+  <tr><td>Fotos</td><td>Escolher a foto de um reporte</td><td>Não</td></tr>
+  <tr><td>Notificações</td><td>Lembretes de aula, criados e agendados no próprio aparelho</td><td>Não</td></tr>
+</table>
+</div>
+<p>O app não usa o microfone. A leitura em voz alta das respostas usa o sintetizador de voz do próprio sistema.</p>
+
+<h2>5. Para que usamos os dados (e com qual base legal)</h2>
+<ul>
+  <li>Prestar as funções que você pede: mapa, rotas, reportes, presença em eventos e assistente (execução do serviço que você solicitou, LGPD art. 7º, V).</li>
+  <li>Localização em segundo plano e movimento no campus: só com seu consentimento, dado ao ligar o recurso e conceder a permissão; você pode retirá-lo a qualquer momento (art. 7º, I).</li>
+  <li>Estatísticas de uso, segurança, prevenção de abuso e melhoria do app (legítimo interesse, art. 7º, IX), sempre com dados anônimos ou pseudônimos.</li>
+</ul>
+<p>Não usamos dados para publicidade, criação de perfis de comportamento ou decisões automatizadas que afetem você.</p>
+
+<h2>6. Com quem compartilhamos</h2>
+<p>Não vendemos nem alugamos dados. Os dados enviados ficam no servidor do Campus Connected e podem ser acessados apenas por:</p>
+<ul>
+  <li><strong>Equipe de administração do campus</strong> autorizada no painel do app (com senha e verificação em duas etapas), que trata os reportes e vê métricas agregadas de uso.</li>
+  <li><strong>Provedor de hospedagem</strong> do servidor, que guarda os dados em nosso nome e não pode usá-los para outros fins.</li>
+  <li><strong>Autoridades</strong>, quando exigido por lei ou ordem judicial.</li>
+</ul>
+<p>O app também depende dos serviços do sistema operacional, como os serviços de localização do Android (Google) e a Google Play, que têm suas próprias políticas de privacidade. O Campus Connected não integra SDKs de publicidade, de análise ou de redes sociais de terceiros.</p>
+
+<h2>7. Por quanto tempo guardamos</h2>
+<div class="tabela">
+<table>
+  <tr><th>Dado</th><th>Prazo no servidor</th></tr>
+  <tr><td>Pontos de movimento no campus</td><td>10 minutos</td></tr>
+  <tr><td>Endereço IP</td><td>Não é gravado</td></tr>
+  <tr><td>Eventos de uso e comentários de avaliação</td><td>90 dias (depois, só totais agregados sem identificador)</td></tr>
+  <tr><td>Perguntas ao assistente (mascaradas)</td><td>180 dias</td></tr>
+  <tr><td>Fotos de reportes</td><td>90 dias depois de o reporte ser resolvido ou descartado</td></tr>
+  <tr><td>Texto dos reportes e presenças em eventos</td><td>Enquanto forem necessários para o atendimento e o registro do evento</td></tr>
+</table>
+</div>
+<p>Os dados que ficam no aparelho permanecem até você apagá-los ou desinstalar o app.</p>
+
+<h2>8. Segurança</h2>
+<p>A comunicação entre o app e o servidor usa HTTPS. Fotos passam por antivírus e perdem os metadados. O identificador do aparelho é guardado cifrado. O acesso ao painel de administração exige senha forte e código de verificação em duas etapas, e as ações administrativas ficam registradas.</p>
+
+<h2>9. Seus direitos</h2>
+<p>Pela LGPD, você pode pedir confirmação de que tratamos seus dados, acesso, correção, anonimização, eliminação, informação sobre compartilhamento e revogação do consentimento. Como o app não pede seu nome nem cria conta, na maioria dos casos não conseguimos ligar um dado do servidor a você. Para pedir a exclusão de um reporte, informe o número de protocolo mostrado no app. Escreva para <a href="mailto:rafaelrscaldeira@gmail.com">rafaelrscaldeira@gmail.com</a>; respondemos em até 15 dias. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>
+<p>Você controla a coleta a qualquer momento: desligue a contagem de faltas ou o movimento no mapa no app, revogue as permissões nas configurações do aparelho, limpe os dados do app ou desinstale-o.</p>
+
+<h2>10. Crianças</h2>
+<p>O Campus Connected é feito para estudantes e frequentadores de um campus universitário e não é direcionado a crianças menores de 13 anos. Não coletamos conscientemente dados de crianças.</p>
+
+<h2>11. Mudanças nesta política</h2>
+<p>Se esta política mudar, publicaremos a nova versão nesta página com a data de atualização. Se passarmos a coletar um novo tipo de dado, pediremos sua permissão no app antes.</p>
+
+<h2>12. Contato</h2>
+<p>Rafael Rego dos Santos Caldeira<br>
+E-mail: <a href="mailto:rafaelrscaldeira@gmail.com">rafaelrscaldeira@gmail.com</a></p>
+
+<footer>Campus Connected · Política de Privacidade · versão de 9 de dezembro de 2026</footer>
+</main>
+</body>
+</html>
